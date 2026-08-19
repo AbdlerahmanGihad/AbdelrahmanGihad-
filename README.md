@@ -1,4 +1,4 @@
-# Hi, I'm Abdelrahman Gihad 👋
+# Hi, I'm Abdelrahman Jehad 👋
 
 ### 🤖 AI Student | Machine Learning & Data Science
 
